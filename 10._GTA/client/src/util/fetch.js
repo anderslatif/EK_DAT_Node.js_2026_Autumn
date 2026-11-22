@@ -1,7 +1,10 @@
-const BASE_URL = import.meta.env.VITE_BASE_URL;
+import { get } from "svelte/store";
+import { BASE_URL } from "../stores/environmentVariablesStore.js";
+
+// const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 export async function fetchGet(endpoint) {
-    const response = await fetch(BASE_URL + endpoint, {
+    const response = await fetch(get(BASE_URL) + endpoint, {
         credentials: 'include'
     });
     return await response.json();
