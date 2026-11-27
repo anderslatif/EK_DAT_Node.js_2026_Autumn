@@ -38,10 +38,10 @@ CREATE TABLE IF NOT EXISTS campaigns (
 // DML
 // Seeding
 if (createMode) {
-    db.exec("INSERT INTO players (name, role) VALUES ('Joshua', 'dungeon_master')");
-    db.exec("INSERT INTO players (name, role) VALUES ('Sofus', 'player')");
-    db.exec("INSERT INTO players (name, role) VALUES ('Janus', 'player')");
-    db.exec("INSERT INTO players (name, role) VALUES ('Silke', 'player')");
+    db.exec("INSERT INTO players (name, role) VALUES ('Joshua', 'dungeon_master');");
+    db.exec("INSERT INTO players (name, role) VALUES ('Sofus', 'player');");
+    db.exec("INSERT INTO players (name, role) VALUES ('Janus', 'player');");
+    db.exec("INSERT INTO players (name, role) VALUES ('Silke', 'player');");
     db.exec("INSERT INTO campaigns (dungeon_master_id, name, custom_made) VALUES (1, 'The Vampire Queen', 1);");
 }
 
