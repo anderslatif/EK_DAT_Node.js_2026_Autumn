@@ -1,6 +1,8 @@
 import db from './connection.js';
 
-const createMode = true;
+// process.argv.find((argument) => argument === '--create-database');
+
+const createMode = process.argv.includes('--create-database');
 
 if (createMode) {
     db.exec("DROP TABLE IF EXISTS campaigns;");
