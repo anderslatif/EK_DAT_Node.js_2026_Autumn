@@ -27,8 +27,10 @@ https://www.mongodb.com/resources/languages/json-schema-examples
 show databases                  show dbs
 use <database_name>             use <database_name>
 create table <table_name>       db.createCollection("<collection_name>") 
-DROP TABLE <table_name>         db.collection.drop("<collection_name>")
+DROP TABLE <table_name>         db.<collection>.drop()
 
 
 INSERT                          db.<collection>.insertOne, insertMany   
-SELECT                          db.<collection>.find({ <key>: <search_criteria> })
+SELECT                          db.<collection>.find({ <search_criteria> })
+UPDATE                          db.<collection>.updateOne(<search_criteria>, <update_with>), updateMany, replaceOne, replaceMany
+DELETE                          db.<collection>.deleteOne(<search_criteria>), deleteMany
