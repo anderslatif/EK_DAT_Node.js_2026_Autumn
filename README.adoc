@@ -269,4 +269,21 @@ Use the weekly study hours to work on the exam project.
 link:00._Course_Material/00._Meta_Course_Material/exam_requirements.md[Exam Requirements]
 
 
+| 13. MongoDB
+| Dec. 4th
+a|
+* Database paradigms
+* MongoDB vs. relational databases.
+* MongoDB in shell. 
+* MongoDB in Node.js
+* MongoDB in cloud (Atlas)
+a|
+* Knows different database paradigms. 
+* Can argue in what cases MongoDB excels and when it is the right choice. 
+* Can contrast and compare relational databases and MongoDB.
+* Understands the moving part of MongoDB (database, shell, driver). 
+* Can do basic CRUD with MongoDB by heart.
+* Can use MongoDB in Node.js given a code snippet for how to set it up.
+a|
+
 |===
