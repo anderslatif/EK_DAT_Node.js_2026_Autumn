@@ -27,6 +27,10 @@ io.on("connection", (socket) => {
         // socket.emit("server-sent-color", data);
     });
 
+    socket.on("disconnect", () => {
+        console.log("Socket left with id", socket.id);
+    });
+
 });
 
 

@@ -1,1 +1,7 @@
-<h1>TEST</h1>
+<script>
+  import Colors from "./components/Colors/Colors.svelte";
+
+</script>
+
+
+<Colors />

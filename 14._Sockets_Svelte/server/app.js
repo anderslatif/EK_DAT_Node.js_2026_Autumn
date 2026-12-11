@@ -8,7 +8,11 @@ const server = http.createServer(app);
 
 import { Server } from 'socket.io';
 
-const io = new Server(server);
+const io = new Server(server, {
+    cors: {
+        origin: "http://localhost:5173"
+    }
+});
 
 io.on("connection", (socket) => {
     console.log("A socket connected", socket.id);
@@ -23,6 +27,10 @@ io.on("connection", (socket) => {
 
         // updates ONLY the socket ITSELF
         // socket.emit("server-sent-color", data);
+    });
+
+    socket.on("disconnect", () => {
+        console.log("Socket left with id", socket.id);
     });
 
 });
