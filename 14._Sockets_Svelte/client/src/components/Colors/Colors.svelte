@@ -8,11 +8,16 @@
     let socket;
 
     onMount(() => {
-        socket = io($BASE_URL);
+        socket = io($BASE_URL, {
+            withCredentials: true
+        });
 
         socket.on("server-sent-color", (data) => {
             // Do NOT do this normally, use stores and set it on <svelte:body /> preferably in App.svelte
             document.body.style.backgroundColor = data.data;
+
+            console.log(data);
+
         });
     });
 

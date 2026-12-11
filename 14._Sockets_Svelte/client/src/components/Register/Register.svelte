@@ -1,5 +1,6 @@
 <script>
     import { BASE_URL } from "../../stores/generalStore.js";
+    import { nickname } from "../../stores/nicknameStore.js";
 
     let nicknameInputValue;
 
@@ -14,7 +15,9 @@
         });
         const result = await response.json();
 
-        console.log(result);
+        nickname.set(result.data);
+
+        localStorage.setItem('nickname', result.data);
     }
 </script>
 
